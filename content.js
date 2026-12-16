@@ -17,7 +17,7 @@ window.CONTENT = {
     "logo": "https://ora-retreats.com/images/logo-primary.png",
     "email": "hello@ora-retreats.com",
     "instagram": "https://www.instagram.com/ora_retreats",
-    "footer": "© 2026 ora retreats. All rights reserved.",
+    "footer": "© 2026 ora retreats. all rights reserved.",
     "navRetreats": "Retreats",
     "navAbout": "About",
     "navContact": "Contact",
@@ -32,7 +32,7 @@ window.CONTENT = {
         "video": "video/hero.mp4",
         "image": "video/poster.jpg",
         "title": "*ora* (noun) —",
-        "subtitle": "A sanctuary for the soul, a space where feminine energy flourishes and movement becomes a way to reconnect with yourself.",
+        "subtitle": "a sanctuary for the soul, a space where feminine energy flourishes and movement becomes a way to reconnect with yourself.",
         "button": "Discover our retreats",
         "link": "retreats.html",
         "height": "full"
@@ -46,7 +46,7 @@ window.CONTENT = {
         "type": "text",
         "visible": true,
         "title": "",
-        "body": "*ora* was created from the belief that we all need a place to pause. A place where life feels a little softer, where thoughtfully curated homes invite you to exhale and where yoga and stillness help you nourish your inner world.",
+        "body": "*ora* was created from the belief that we all need a place to pause. a place where life feels a little softer, where thoughtfully curated homes invite you to exhale and where yoga and stillness help you nourish your inner world.",
         "button": "Discover our retreats",
         "link": "retreats.html",
         "layout": "center",
@@ -62,7 +62,7 @@ window.CONTENT = {
         "type": "tiles",
         "visible": true,
         "title": "",
-        "items": "video/poster.jpg | Women's winter day retreat | winter.html\nhttps://ora-retreats.com/images/image_2.jpeg | Dolce far niente | puglia.html"
+        "items": "images/winter-tile.jpg | winter day retreat | winter.html | antwerp, belgium - saturday january 23rd | bookings open\nimages/puglia-tile.jpg | dolce far niente | puglia.html | puglia, italy - october 2026"
       }
     ],
     "about": [
@@ -70,7 +70,7 @@ window.CONTENT = {
         "type": "statement",
         "visible": true,
         "eyebrow": "about *ora*",
-        "text": "Somewhere along the way, slowing down started to feel like a luxury.",
+        "text": "somewhere along the way, slowing down started to feel like a luxury.",
         "note": "",
         "button": "",
         "link": "",
@@ -82,7 +82,7 @@ window.CONTENT = {
         "title": "",
         "subtitle": "",
         "eyebrow": "",
-        "body": "In a world that constantly asks us to do more and move faster, *ora* is an invitation to slow down.",
+        "body": "in a world that constantly asks us to do more and move faster, *ora* is an invitation to slow down.",
         "button": "",
         "link": "",
         "layout": "center",
@@ -94,7 +94,7 @@ window.CONTENT = {
       {
         "type": "trio",
         "visible": true,
-        "items": "To pause.\nTo breathe.\nTo be.",
+        "items": "to pause.\nto breathe.\nto be.",
         "tone": "sand"
       },
       {
@@ -103,7 +103,7 @@ window.CONTENT = {
         "title": "",
         "subtitle": "",
         "eyebrow": "what we do",
-        "body": "*ora* is about coming back to the simple things that make us feel good. Moving our bodies. Eating well. Resting deeply. Being surrounded by women. Having nowhere to be.\n\nWe create a safe space to let go of expectations, to quiet the noise and give yourself the attention you so often give to everything else.\n\nMind, body and soul are always at the heart of what we do.",
+        "body": "*ora* is about coming back to the simple things that make us feel good. moving our bodies. eating well. resting deeply. being surrounded by women. having nowhere to be.\n\nwe create a safe space to let go of expectations, to quiet the noise and give yourself the attention you so often give to everything else.\n\nmind, body and soul are always at the heart of what we do.",
         "button": "",
         "link": "",
         "layout": "columns",
@@ -116,9 +116,9 @@ window.CONTENT = {
         "type": "text",
         "visible": true,
         "title": "the souls behind *ora*",
-        "subtitle": "Meet Julie & Rilke",
+        "subtitle": "meet julie & rilke",
         "eyebrow": "the founders",
-        "body": "*ora* came to life long before there was a name. It grew from years of friendship, long kitchen table conversations, shared travels and a mutual love for a wellbeing in every sense of the word.\n\nWe live in a world that encourages being busy. Always connected. Always moving. Yet so many women are craving the exact opposite: more space, more balance and more moments to simply be.\n\nJulie is a yoga teacher, trained in Bali with more than 200 hours of practice, and leads part of the practice during the retreats. She is on her own spiritual path, and found her way home to yoga through her personal journey. With *ora*, she hopes to share that same feeling with other women offering a place to discover what yoga can mean beyond the mat.\n\nWith years of experience in event and incentive travel, creating meaningful experiences and making people feel welcome has always been at the heart of what Rilke does. She discovered the beauty of yoga and everything it stands for by travelling the world on her own. She got introduced to different cultures, unexpected connections and places that left a lasting impression. Along the way, yoga became another reminder that the most meaningful moments are often the simplest ones.\n\nTheir compatibility through their experiences — both professionally and in life, made sense. Together they've dreamed of creating something that has meaning. And with that, *ora* was born.\n\nWhether you're joining the retreat to seek connection, or to find stillness within yourself: you have a place at *ora* whatever your purpose or intention may be.",
+        "body": "*ora* came to life long before there was a name. it grew from years of friendship, long kitchen table conversations, shared travels and a mutual love for a wellbeing in every sense of the word.\n\nwe live in a world that encourages being busy. always connected. always moving. yet so many women are craving the exact opposite: more space, more balance and more moments to simply be.\n\njulie is a yoga teacher, trained in bali with more than 200 hours of practice, and leads part of the practice during the retreats. she is on her own spiritual path, and found her way home to yoga through her personal journey. with *ora*, she hopes to share that same feeling with other women offering a place to discover what yoga can mean beyond the mat.\n\nwith years of experience in event and incentive travel, creating meaningful experiences and making people feel welcome has always been at the heart of what rilke does. she discovered the beauty of yoga and everything it stands for by travelling the world on her own. she got introduced to different cultures, unexpected connections and places that left a lasting impression. along the way, yoga became another reminder that the most meaningful moments are often the simplest ones.\n\ntheir compatibility through their experiences — both professionally and in life, made sense. together they've dreamed of creating something that has meaning. and with that, *ora* was born.\n\nwhether you're joining the retreat to seek connection, or to find stillness within yourself: you have a place at *ora* whatever your purpose or intention may be.",
         "button": "",
         "link": "",
         "layout": "left",
@@ -131,7 +131,7 @@ window.CONTENT = {
         "type": "statement",
         "visible": true,
         "eyebrow": "",
-        "text": "We can't wait to welcome you with an open heart and kindness.",
+        "text": "we can't wait to welcome you with an open heart and kindness.",
         "note": "",
         "button": "Discover our retreats",
         "link": "retreats.html",
@@ -143,12 +143,12 @@ window.CONTENT = {
         "type": "contacthero",
         "visible": true,
         "image": "https://ora-retreats.com/images/hero.jpg",
-        "title": "Contact",
+        "title": "contact",
         "subtitle": "we'd love to hear from you",
-        "body": "Whether you'd like to make a booking, have a question, want to explore a collaboration, or simply want to say hello — we're here.",
-        "name": "Name",
-        "mail": "Email",
-        "message": "Message",
+        "body": "whether you'd like to make a booking, have a question, want to explore a collaboration, or simply want to say hello — we're here.",
+        "name": "name",
+        "mail": "email",
+        "message": "message",
         "button": "Send via email"
       }
     ],
@@ -157,9 +157,9 @@ window.CONTENT = {
         "type": "hero",
         "visible": true,
         "video": "",
-        "image": "video/poster.jpg",
+        "image": "images/winter-header.jpg",
         "title": "women's winter day retreat",
-        "subtitle": "sat. january 23rd · schilde, antwerp",
+        "subtitle": "saturday january 23rd · schilde, antwerp",
         "button": "Reserve your spot",
         "link": "mailto:hello@ora-retreats.com?subject=Women%27s%20winter%20day%20retreat",
         "height": "medium"
@@ -167,7 +167,7 @@ window.CONTENT = {
       {
         "type": "facts",
         "visible": true,
-        "items": "date | sat. january 23rd\ntime | 09h30 – 16h30\nplace | schilde, antwerp\nspots | 10 · women only"
+        "items": "date | saturday january 23rd\ntime | 09h30 – 16h30\nplace | schilde, antwerp\nspots | 10 · women only"
       },
       {
         "type": "statement",
@@ -193,6 +193,12 @@ window.CONTENT = {
         "line": false,
         "image": "",
         "imageSide": "right"
+      },
+      {
+        "type": "gallery",
+        "visible": true,
+        "title": "",
+        "images": "images/winter-extra-1.jpg\nimages/winter-extra-2.jpg\nimages/winter-extra-3.jpg\nimages/winter-extra-4.jpg"
       },
       {
         "type": "text",
@@ -228,11 +234,13 @@ window.CONTENT = {
         "body": "inspired by the beauty of nature and the warmth of feeling at home, this intimate women’s day retreat invites you to find ways to regulate your nervous system through grounding yoga practices, meditation and moments of deep rest. we’ll explore ways to release tension, reconnect with your body and create more room for balance in everyday life.\n\na day to reconnect with yourself and gently set intentions for the year ahead.",
         "button": "",
         "link": "",
-        "layout": "columns",
+        "layout": "left",
         "tone": "light",
         "line": false,
         "image": "",
-        "imageSide": "right"
+        "imageSide": "right",
+        "programTitle": "program",
+        "program": "09h30 – 10h00 | arrival · tea, coffee & snacks\n10h00 – 10h30 | welcome ceremony · our story\n10h30 – 11h45 | vinyasa flow\n11h45 – 12h30 | free time · fire & a walk in the garden\n12h30 – 13h30 | nourishing lunch\n13h30 – 14h00 | silent walk\n14h00 – 15h00 | intuitive practice\n15h00 – 15h20 | short break · coffee & tea\n15h20 – 16h30 | slow down & closing ceremony"
       },
       {
         "type": "text",
@@ -240,7 +248,7 @@ window.CONTENT = {
         "title": "",
         "subtitle": "",
         "eyebrow": "join us",
-        "body": "come on your own, or make a day of it with a woman you love: a friend, mother, daughter or grandmother… everyone deserves a little time to feel at home within themselves. together we will make a beautiful, heartwarming day out of it.\n\nsend us a DM or mail to hello@ora-retreats.com for more information and reservations.\n\nhope to meet you on the mat 🕯️🤍\n\nwith love,\njulie & rilke",
+        "body": "come on your own, or make a day of it with a woman you love: a friend, mother, daughter or grandmother… everyone deserves a little time to feel at home within themselves. together we will make a beautiful, heartwarming day out of it.\n\nhope to meet you on the mat 🕯️🤍\n\nwith love,\njulie & rilke",
         "button": "Reserve your spot",
         "link": "mailto:hello@ora-retreats.com?subject=Women%27s%20winter%20day%20retreat",
         "layout": "center",
@@ -271,8 +279,8 @@ window.CONTENT = {
         "type": "statement",
         "visible": true,
         "eyebrow": "here. now.",
-        "text": "It's the idea that not every moment has to be productive.",
-        "note": "Sometimes the greatest luxury is slowing down, taking in the view and simply being in the moment.",
+        "text": "it's the idea that not every moment has to be productive.",
+        "note": "sometimes the greatest luxury is slowing down, taking in the view and simply being in the moment.",
         "button": "",
         "link": "",
         "tone": "light"
@@ -283,7 +291,7 @@ window.CONTENT = {
         "title": "",
         "subtitle": "",
         "eyebrow": "the retreat",
-        "body": "In Italian, *ora* means now — the art of being fully present. Yoga, in its oldest sense, means to still the fluctuations of the mind. During the retreat we bring the two together: a few days to take things at a gentler pace, to come back to your breath and to simply be.",
+        "body": "in italian, *ora* means now — the art of being fully present. yoga, in its oldest sense, means to still the fluctuations of the mind. during the retreat we bring the two together: a few days to take things at a gentler pace, to come back to your breath and to simply be.",
         "button": "",
         "link": "",
         "layout": "center",
@@ -301,14 +309,14 @@ window.CONTENT = {
       {
         "type": "text",
         "visible": true,
-        "title": "Casa Maiora",
-        "body": "We believe luxury can be quiet. It's found in beautiful spaces that don't ask for your attention but gently hold it. It's found in thoughtful details.\n\nThat's why we carefully curate every part of the experience. A beautiful home that feels calm from the moment you arrive. Fresh, nourishing meals prepared with care by a private chef. Small, intimate groups. High-quality practices and materials.\n\nEvery element is chosen with intention. Not to impress, but to create an experience that feels effortless and grounding.\n\nJust a few minutes driving from the Adriatic sea and the whitewashed town of Ostuni, you find Casa Maiora. A house designed by Studio Andrew Trotter and built from local stone in the traditional Puglian style. The villa holds four beautifully designed bedrooms: three double rooms with their own private garden and outdoor shower, and one twin room with two single beds overlooking the pool and the Ostuni coastline beyond.\n\nOutside, you'll find shaded terraces, a sun-drenched pool and an open-air kitchen with a wood-fired oven. There are spaces to gather and just as importantly, spaces to retreat; to read beneath an olive tree, to take an afternoon nap or simply to enjoy the silence.\n\nEnjoy a massage in the comfort of Casa Maiora, where experienced hands help release tension and bring your body back into balance.\n\nThere is no schedule to keep beyond the practices, nowhere you need to be, and no expectation to do anything other than be present.",
+        "title": "casa maiora",
+        "body": "we believe luxury can be quiet. it's found in beautiful spaces that don't ask for your attention but gently hold it. it's found in thoughtful details.\n\nthat's why we carefully curate every part of the experience. a beautiful home that feels calm from the moment you arrive. fresh, nourishing meals prepared with care by a private chef. small, intimate groups. high-quality practices and materials.\n\nevery element is chosen with intention. not to impress, but to create an experience that feels effortless and grounding.\n\njust a few minutes driving from the adriatic sea and the whitewashed town of ostuni, you find casa maiora. a house designed by studio andrew trotter and built from local stone in the traditional puglian style. the villa holds four beautifully designed bedrooms: three double rooms with their own private garden and outdoor shower, and one twin room with two single beds overlooking the pool and the ostuni coastline beyond.\n\noutside, you'll find shaded terraces, a sun-drenched pool and an open-air kitchen with a wood-fired oven. there are spaces to gather and just as importantly, spaces to retreat; to read beneath an olive tree, to take an afternoon nap or simply to enjoy the silence.\n\nenjoy a massage in the comfort of casa maiora, where experienced hands help release tension and bring your body back into balance.\n\nthere is no schedule to keep beyond the practices, nowhere you need to be, and no expectation to do anything other than be present.",
         "button": "",
         "link": "",
         "layout": "columns",
         "image": "",
         "imageSide": "right",
-        "subtitle": "A space that breathes both quiet luxury and simple living.",
+        "subtitle": "a space that breathes both quiet luxury and simple living.",
         "line": false,
         "tone": "dark",
         "eyebrow": "the house"
@@ -316,31 +324,31 @@ window.CONTENT = {
       {
         "type": "gallery",
         "visible": true,
-        "title": "See the house",
+        "title": "see the house",
         "images": "https://ora-retreats.com/images/moodboard-01.jpg\nhttps://ora-retreats.com/images/moodboard-02.jpg\nhttps://ora-retreats.com/images/moodboard-03.jpg\nhttps://ora-retreats.com/images/moodboard-04.jpg\nhttps://ora-retreats.com/images/moodboard-05.jpg\nhttps://ora-retreats.com/images/moodboard-07.jpg\nhttps://ora-retreats.com/images/moodboard-08.jpg\nhttps://ora-retreats.com/images/moodboard-09.jpg\nhttps://ora-retreats.com/images/moodboard-10.jpg\nhttps://ora-retreats.com/images/moodboard-11.jpg\nhttps://ora-retreats.com/images/moodboard-12.jpg\nhttps://ora-retreats.com/images/moodboard-13.jpg\nhttps://ora-retreats.com/images/moodboard-14.jpg\nhttps://ora-retreats.com/images/moodboard-15.jpg\nhttps://ora-retreats.com/images/moodboard-16.jpg\nhttps://ora-retreats.com/images/moodboard-17.jpg\nhttps://ora-retreats.com/images/moodboard-18.jpg\nhttps://ora-retreats.com/images/moodboard-19.jpg"
       },
       {
         "type": "prices",
         "visible": true,
-        "title": "Practical details",
-        "items": "Private double room | €2800\nShared double room | €2200\nTwin shared room | €1900",
+        "title": "practical details",
+        "items": "private double room | €2800\nshared double room | €2200\ntwin shared room | €1900",
         "button": "Book your retreat",
         "link": "contact.html"
       },
       {
         "type": "lists",
         "visible": true,
-        "leftTitle": "Included",
-        "left": "x4 nights accommodation at Casa Maiora\nx3 daily yoga & other movement practices, led by Julie and guest teachers\n- Morning breathwork, energizing Vinyasa, intuitive afternoon practice, and restorative Yin or slow flow to end the day\nWater, coffee, tea available all day\nNourishing, light breakfasts to awaken your body gently and fuel your day\nMediterranean-inspired cuisine for lunch and dinner, prepared by a private chef using fresh, seasonal ingredients\nAccess to the pool, private gardens and outdoor showers\nMoments of connection and quiet reflection, woven throughout the days\nSupport with travel planning, including transfer coordination from Brindisi Airport",
-        "rightTitle": "Not included",
-        "right": "Flights and transport to the retreat location (we'll help coordinate transfers from Brindisi Airport to make your arrival smooth and easy)\nTravel insurance and/or trip cancellation insurance\nMassages or any other activities outside the organised program",
+        "leftTitle": "included",
+        "left": "x4 nights accommodation at casa maiora\nx3 daily yoga & other movement practices, led by julie and guest teachers\n- morning breathwork, energizing vinyasa, intuitive afternoon practice, and restorative yin or slow flow to end the day\nwater, coffee, tea available all day\nnourishing, light breakfasts to awaken your body gently and fuel your day\nmediterranean-inspired cuisine for lunch and dinner, prepared by a private chef using fresh, seasonal ingredients\naccess to the pool, private gardens and outdoor showers\nmoments of connection and quiet reflection, woven throughout the days\nsupport with travel planning, including transfer coordination from brindisi airport",
+        "rightTitle": "not included",
+        "right": "flights and transport to the retreat location (we'll help coordinate transfers from brindisi airport to make your arrival smooth and easy)\ntravel insurance and/or trip cancellation insurance\nmassages or any other activities outside the organised program",
         "image": "https://ora-retreats.com/images/sample_itinerary.jpeg"
       },
       {
         "type": "statement",
         "visible": true,
         "eyebrow": "",
-        "text": "Here. Now.",
+        "text": "here. now.",
         "note": "",
         "button": "Book your retreat",
         "link": "contact.html",

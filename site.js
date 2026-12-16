@@ -2,14 +2,14 @@
 let C=window.CONTENT;
 const preview=location.hash==="#preview";
 const esc=s=>String(s||"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
-const md=s=>esc(s).replace(/\*(ora)\*/g,"$1").replace(/\*\*([\s\S]+?)\*\*/g,"<strong>$1</strong>").replace(/\*(.+?)\*/g,"<em>$1</em>").replace(/(?<![@\w.\-\/>])ora(?![\w\-@.])/g,"<em>ora</em>");
+const md=s=>esc(s).replace(/\*(ora)\*/g,"$1").replace(/\*\*([\s\S]+?)\*\*/g,"<strong>$1</strong>").replace(/\*(.+?)\*/g,"<em>$1</em>").replace(/(?<![@\w.\-\/>])ora(?![\w\-@]|\.\w)/g,"<em>ora</em>");
 const paras=s=>String(s||"").split(/\n\n+/).map(p=>"<p>"+md(p).replace(/\n/g,"<br>")+"</p>").join("");
 const lines=s=>String(s||"").split("\n").map(x=>x.trim()).filter(Boolean);
 const btn=s=>s.button?`<a class="btn" href="${esc(s.link)}">${esc(s.button)}</a>`:"";
 const reduce=matchMedia("(prefers-reduced-motion: reduce)").matches;
 const tone=s=>s.tone&&s.tone!=="light"?` class="tone-${s.tone}"`:"";
 const R={
-tiles:s=>`<section class="tilesec"><div class="tiles">${lines(s.items).map(l=>{const[im,t,lk]=l.split("|").map(x=>x.trim());return`<a class="tile reveal" href="${esc(lk)}"><img src="${esc(im)}" alt="${esc(t)}"><b>${esc(t)}</b></a>`}).join("")}</div></section>`,
+tiles:s=>`<section class="tilesec"><div class="tiles">${lines(s.items).map(l=>{const[im,t,lk,...ex]=l.split("|").map(x=>x.trim());return`<a class="tile reveal" href="${esc(lk)}"><img src="${esc(im)}" alt="${esc(t)}"><div class="cap"><b>${md(t)}</b>${ex.filter(Boolean).map(x=>`<span>${md(x)}</span>`).join("")}</div></a>`}).join("")}</div></section>`,
 statement:s=>`<section${tone(s)}><div class="stm reveal">${s.eyebrow?`<p class="eb">${md(s.eyebrow)}</p>`:""}<blockquote>${md(s.text)}</blockquote>${s.note?`<p class="note">${md(s.note)}</p>`:""}${btn(s)}</div></section>`,
 facts:s=>`<section class="factsec"><div class="facts reveal">${lines(s.items).map(l=>{const[a,b]=l.split("|");return`<div><span>${esc(a.trim())}</span><b>${md((b||"").trim())}</b></div>`}).join("")}</div></section>`,
 trio:s=>`<section${tone(s)}><div class="trio">${lines(s.items).map((l,i)=>`<div class="reveal"><span>0${i+1}</span><b>${md(l)}</b></div>`).join("")}</div></section>`,
@@ -19,7 +19,8 @@ marquee:s=>{const t=md(s.text)+"&nbsp;&nbsp;·&nbsp;&nbsp;",h=t.repeat(6);return
 text:s=>{const tn=s.tone&&s.tone!=="light"?` class="tone-${s.tone}"`:"",l=s.layout||"center",img=s.image?`<div class="tm reveal"><img src="${esc(s.image)}" alt=""></div>`:"",
 head=(s.eyebrow?`<p class="eb">${md(s.eyebrow)}</p>`:"")+(s.title?`<h2 class="${s.line?"ln":""}">${md(s.title)}</h2>`:"")+(s.subtitle?`<p class="sub">${md(s.subtitle)}</p>`:"");
 if(l==="columns")return `<section${tn}><div class="wide reveal">${head}<div class="cols2">${(()=>{const p=String(s.body||"").split(/\n\n+/).map(x=>"<p>"+md(x).replace(/\n/g,"<br>")+"</p>"),h=Math.max(1,Math.floor(p.length/2));return `<div>${p.slice(0,h).join("")}</div><div>${p.slice(h).join("")}</div>`})()}</div>${s.button?`<p class="c">${btn(s)}</p>`:""}</div></section>`;
-if(l==="left")return `<section${tn}><div class="wide">${head}<div class="tx2 ${img?"withimg ":""}${s.imageSide==="left"?"imgleft":""}"><div class="reveal">${paras(s.body)}${btn(s)}</div>${img}</div></div></section>`;
+const prog=s.program?`<div class="prog reveal">${s.programTitle?`<h3>/ ${md(s.programTitle)}</h3>`:""}<ul>${lines(s.program).map(x=>{const[a,b]=x.split("|").map(y=>y.trim());return `<li><span>${esc(a)}</span>${md(b||"")}</li>`}).join("")}</ul></div>`:"";
+if(l==="left")return `<section${tn}><div class="wide">${head}<div class="tx2 ${img||prog?"withimg ":""}${s.imageSide==="left"?"imgleft":""}"><div class="reveal">${paras(s.body)}${btn(s)}</div>${prog||img}</div></div></section>`;
 return `<section${tn}><div class="narrow reveal">${head}${paras(s.body)}${btn(s)}</div></section>`},
 gallery:s=>`<section>${s.title?`<h2>${md(s.title)}</h2>`:""}<div class="gallery">${lines(s.images).map(u=>`<img class="reveal" loading="lazy" src="${esc(u)}" alt="${esc(s.title||'ora retreat')}">`).join("")}</div></section>`,
 prices:s=>`<section class="center"><h2>${md(s.title)}</h2><div class="cards">${lines(s.items).map(l=>{const[a,b]=l.split("|");return`<div class="card reveal">${esc(a)}<b>${esc(b)}</b></div>`}).join("")}</div>${btn(s)}</section>`,

@@ -137,3 +137,14 @@ body{line-height:1.55}
 /* lopende band */
 .marq{padding:16px 0}.marq .track{animation-duration:140s}.marq span{font-size:1.1rem;letter-spacing:.2em}
 @media(max-width:860px){.chero .cwrap{grid-template-columns:1fr}.trio{grid-template-columns:1fr}.trio div{border-left:0;border-top:1px solid #0002}.tiles{grid-template-columns:1fr}.tx2.withimg .tm{position:static}.facts div{border-left:0;border-top:1px solid #0002}}
+
+/* v8: retreat tiles in the menu font, no stretching on hover */
+.tile .cap{position:absolute;left:0;right:0;bottom:34px;z-index:2;text-align:center;padding:0 20px;color:#fff}
+.tile .cap b,.ed .tile .cap b,.ed .tile:hover .cap b{position:static;display:block;margin:0 0 10px;font:400 .95rem var(--navf),sans-serif;letter-spacing:.2em;text-transform:uppercase;transition:none}
+.tile .cap span{display:block;font-size:1.1rem;letter-spacing:.03em;opacity:.9;line-height:1.4}
+/* v8: program overview next to text */
+.prog h3{text-transform:uppercase;letter-spacing:.08em;font-size:1.3rem;margin-bottom:22px}
+.prog ul{list-style:none;padding:0;margin:0}
+.prog li{display:grid;grid-template-columns:8.5em 1fr;gap:1em;padding:12px 0;border-bottom:1px solid currentColor;border-color:color-mix(in srgb,currentColor 18%,transparent)}
+.prog li span{font:400 .78rem var(--navf),sans-serif;letter-spacing:.12em;padding-top:.35em;opacity:.8}
+@media(max-width:760px){.prog{margin-top:30px}.prog li{grid-template-columns:7.5em 1fr}}
