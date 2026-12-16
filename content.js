@@ -30,7 +30,7 @@ window.CONTENT = {
         "type": "hero",
         "visible": true,
         "video": "video/hero.mp4",
-        "image": "video/poster.jpg",
+        "image": "https://ora-retreats.com/images/hero.jpg",
         "title": "*ora* (noun) —",
         "subtitle": "a sanctuary for the soul, a space where feminine energy flourishes and movement becomes a way to reconnect with yourself.",
         "button": "Discover our retreats",
@@ -266,8 +266,8 @@ window.CONTENT = {
         "image": "https://ora-retreats.com/images/moodboard-01.jpg",
         "title": "*dolce far niente*",
         "subtitle": "the sweetness of doing nothing",
-        "button": "Book your retreat",
-        "link": "contact.html",
+        "button": "",
+        "link": "",
         "height": "medium"
       },
       {
@@ -332,8 +332,8 @@ window.CONTENT = {
         "visible": true,
         "title": "practical details",
         "items": "private double room | €2800\nshared double room | €2200\ntwin shared room | €1900",
-        "button": "Book your retreat",
-        "link": "contact.html"
+        "button": "",
+        "link": ""
       },
       {
         "type": "lists",
@@ -350,8 +350,8 @@ window.CONTENT = {
         "eyebrow": "",
         "text": "here. now.",
         "note": "",
-        "button": "Book your retreat",
-        "link": "contact.html",
+        "button": "",
+        "link": "",
         "tone": "dark"
       }
     ]
