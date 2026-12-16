@@ -198,7 +198,7 @@ window.CONTENT = {
         "type": "gallery",
         "visible": true,
         "title": "",
-        "images": "images/winter-extra-1.jpg\nimages/winter-extra-2.jpg\nimages/winter-extra-3.jpg\nimages/winter-extra-4.jpg"
+        "images": "images/winter-extra-1.jpg\nimages/winter-extra-2.jpg\nimages/winter-extra-4.jpg\nimages/winter-extra-3.jpg"
       },
       {
         "type": "text",
@@ -220,7 +220,7 @@ window.CONTENT = {
         "visible": true,
         "eyebrow": "",
         "text": "less pressure, more awareness.",
-        "note": "a little glimpse of the feeling we want to share at *ora* 🤍",
+        "note": "a little glimpse of the feeling we want to share at *ora*",
         "button": "",
         "link": "",
         "tone": "sand"
@@ -228,7 +228,7 @@ window.CONTENT = {
       {
         "type": "text",
         "visible": true,
-        "title": "what happens when you give your nervous system the space it has been asking for?",
+        "title": "what happens when you give your nervous system\nthe space it has been asking for?",
         "subtitle": "space to reset and restore.",
         "eyebrow": "the day",
         "body": "inspired by the beauty of nature and the warmth of feeling at home, this intimate women’s day retreat invites you to find ways to regulate your nervous system through grounding yoga practices, meditation and moments of deep rest. we’ll explore ways to release tension, reconnect with your body and create more room for balance in everyday life.\n\na day to reconnect with yourself and gently set intentions for the year ahead.",
@@ -240,7 +240,7 @@ window.CONTENT = {
         "image": "",
         "imageSide": "right",
         "programTitle": "program",
-        "program": "09h30 – 10h00 | arrival · tea, coffee & snacks\n10h00 – 10h30 | welcome ceremony · our story\n10h30 – 11h45 | vinyasa flow\n11h45 – 12h30 | free time · fire & a walk in the garden\n12h30 – 13h30 | nourishing lunch\n13h30 – 14h00 | silent walk\n14h00 – 15h00 | intuitive practice\n15h00 – 15h20 | short break · coffee & tea\n15h20 – 16h30 | slow down & closing ceremony"
+        "program": "09h30 – 10h00 | warm welcome - space to land\n10h00 – 10h30 | welcome ceremony\n10h30 – 11h45 | energetic vinyasa flow\n11h45 – 12h30 | free time to sit by the fire, stroll in the garden, read a book...\n12h30 – 13h30 | nourishing lunch\n13h30 – 14h00 | optional walk\n14h00 – 15h00 | intuitive practice\n15h00 – 15h20 | short break with coffee - tea & snacks\n15h20 – 16h30 | slow down & closing ceremony"
       },
       {
         "type": "text",
@@ -248,7 +248,7 @@ window.CONTENT = {
         "title": "",
         "subtitle": "",
         "eyebrow": "join us",
-        "body": "come on your own, or make a day of it with a woman you love: a friend, mother, daughter or grandmother… everyone deserves a little time to feel at home within themselves. together we will make a beautiful, heartwarming day out of it.\n\nhope to meet you on the mat 🕯️🤍\n\nwith love,\njulie & rilke",
+        "body": "come on your own, or make a day of it with a woman you love: a friend, mother, daughter or grandmother… everyone deserves a little time to feel at home within themselves. together we will make a beautiful, heartwarming day out of it.\n\nhope to meet you on the mat 🤍",
         "button": "Reserve your spot",
         "link": "mailto:hello@ora-retreats.com?subject=Women%27s%20winter%20day%20retreat",
         "layout": "center",
