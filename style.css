@@ -148,3 +148,9 @@ body{line-height:1.55}
 .prog li{display:grid;grid-template-columns:8.5em 1fr;gap:1em;padding:12px 0;border-bottom:1px solid currentColor;border-color:color-mix(in srgb,currentColor 18%,transparent)}
 .prog li span{font:400 .78rem var(--navf),sans-serif;letter-spacing:.12em;padding-top:.35em;opacity:.8}
 @media(max-width:760px){.prog{margin-top:30px}.prog li{grid-template-columns:7.5em 1fr}}
+
+/* v9: about page - title closer to the text below, smaller trio without numbers */
+body[data-page=about] main>section:first-child{padding-bottom:10px}
+body[data-page=about] main>section:first-child+section{padding-top:10px}
+.trio div{padding:26px 20px}
+.trio b{font:italic 300 clamp(1.35rem,2vw,1.8rem) var(--head),serif}

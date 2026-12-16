@@ -304,7 +304,7 @@ window.CONTENT = {
         "type": "gallery",
         "visible": true,
         "title": "",
-        "images": "https://ora-retreats.com/images/image_1.jpeg\nhttps://ora-retreats.com/images/image_2.jpeg\nhttps://ora-retreats.com/images/image_3.jpeg"
+        "images": "images/puglia-2.jpg\nimages/puglia-1.jpg\nimages/puglia-3.jpg"
       },
       {
         "type": "text",
