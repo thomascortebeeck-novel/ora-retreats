@@ -167,7 +167,7 @@ window.CONTENT = {
       {
         "type": "facts",
         "visible": true,
-        "items": "date | saturday january 23rd\ntime | 09h30 – 16h30\nplace | schilde, antwerp\nspots | 10 · women only"
+        "items": "date | saturday january 23rd\ntime | 09h30 – 16h30\nplace | schilde, antwerp\nspots | 10 · women only\nprice | €175"
       },
       {
         "type": "statement",
