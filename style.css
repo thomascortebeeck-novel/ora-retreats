@@ -154,3 +154,8 @@ body[data-page=about] main>section:first-child{padding-bottom:10px}
 body[data-page=about] main>section:first-child+section{padding-top:10px}
 .trio div{padding:26px 20px}
 .trio b{font:italic 300 clamp(1.35rem,2vw,1.8rem) var(--head),serif}
+
+/* v10: gallery in even columns that end at the same height */
+.gallery.js{display:flex!important;gap:14px;columns:auto!important;align-items:flex-start}
+.gallery.js .gcol{flex:1;min-width:0;display:flex;flex-direction:column;gap:14px}
+.gallery.js img{margin:0!important;width:100%;object-fit:cover}

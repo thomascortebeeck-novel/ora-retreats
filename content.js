@@ -198,7 +198,7 @@ window.CONTENT = {
         "type": "gallery",
         "visible": true,
         "title": "",
-        "images": "images/winter-extra-1.jpg\nimages/winter-extra-2.jpg\nimages/winter-extra-4.jpg\nimages/winter-extra-3.jpg"
+        "images": "images/winter-extra-1.jpg\nimages/winter-extra-2.jpg\nimages/winter-extra-4.jpg\nimages/winter-extra-3.jpg\nimages/winter-extra-5.jpg\nimages/winter-extra-6.jpg\nimages/winter-extra-7.jpg\nimages/winter-extra-8.jpg\nimages/winter-extra-9.jpg\nimages/winter-extra-10.jpg\nimages/winter-extra-11.jpg"
       },
       {
         "type": "text",

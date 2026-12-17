@@ -53,8 +53,15 @@ document.getElementById("menu").onclick=()=>document.querySelector("nav").classL
 const form=document.querySelector("form");
 if(form)form.onsubmit=e=>{e.preventDefault();const d=new FormData(form);location.href=`mailto:${s.email}?subject=${encodeURIComponent("ora — "+d.get("n"))}&body=${encodeURIComponent(d.get("m")+"\n\n"+d.get("n")+"\n"+d.get("e"))}`};
 document.querySelectorAll(".gallery img").forEach(i=>i.onclick=()=>{const b=document.createElement("div");b.className="lightbox";b.innerHTML=`<img src="${i.src}" alt="">`;b.onclick=()=>b.remove();document.body.appendChild(b)});
+document.querySelectorAll(".gallery img").forEach(i=>{i.loading="eager";if(!i.complete)i.addEventListener("load",()=>{clearTimeout(gt);gt=setTimeout(galleries,60)})});galleries();
 scroll_();
 }
+function galleries(){document.querySelectorAll(".gallery").forEach(g=>{const imgs=g._imgs||(g._imgs=[...g.querySelectorAll("img")]);const w=g.clientWidth;if(!w)return;const n=w>=840?3:w>=520?2:1,gap=14,cw=(w-gap*(n-1))/n;
+const cols=[...Array(n)].map(()=>({el:Object.assign(document.createElement("div"),{className:"gcol"}),h:0,items:[]}));
+imgs.forEach(i=>{i.style.height="";const r=i.naturalWidth?i.naturalHeight/i.naturalWidth:1.25;const c=cols.reduce((a,b)=>b.h<a.h-1?b:a);c.items.push(i);c.h+=cw*r+gap;c.el.appendChild(i)});
+g.replaceChildren(...cols.map(c=>c.el));g.classList.add("js");
+if(n>1){const max=Math.max(...cols.map(c=>c.h));cols.forEach(c=>{const l=c.items[c.items.length-1];if(l&&max-c.h>1){const r=l.naturalWidth?l.naturalHeight/l.naturalWidth:1.25;l.style.height=(cw*r+max-c.h)+"px"}})}})}
+let gt;addEventListener("resize",()=>{clearTimeout(gt);gt=setTimeout(galleries,150)});
 let lastY=0;
 function scroll_(){const h=document.querySelector("header");const pr=document.getElementById("prog");if(pr)pr.style.width=(scrollY/Math.max(1,document.documentElement.scrollHeight-innerHeight)*100)+"%";if(h&&!preview)h.classList.toggle("hide",scrollY>lastY&&scrollY>320&&!document.querySelector("nav.open"));lastY=scrollY;if(h)h.classList.toggle("solid",scrollY>40);
 if(C.theme.animations&&!preview)document.querySelectorAll(".hero .bg").forEach(b=>b.style.transform=`translateY(${scrollY*.12}px)`)}
