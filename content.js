@@ -30,6 +30,7 @@ window.CONTENT = {
         "type": "hero",
         "visible": true,
         "video": "video/hero.mp4",
+        "videoMobile": "video/hero-mobile.mp4",
         "image": "https://ora-retreats.com/images/hero.jpg",
         "title": "*ora* (noun) —",
         "subtitle": "a sanctuary for the soul, a space where feminine energy flourishes and movement becomes a way to reconnect with yourself.",
@@ -273,7 +274,7 @@ window.CONTENT = {
       {
         "type": "facts",
         "visible": true,
-        "items": "date | wed. 28/10 – sun. 1/11/26\nstay | 4 nights\nplace | casa maiora, ostuni, puglia\nfrom | €1900"
+        "items": "date | wed. 28/10 – sun. 1/11/26\nstay | 4 nights\nplace | casa maiora, ostuni, puglia"
       },
       {
         "type": "statement",
@@ -326,14 +327,6 @@ window.CONTENT = {
         "visible": true,
         "title": "see the house",
         "images": "https://ora-retreats.com/images/moodboard-01.jpg\nhttps://ora-retreats.com/images/moodboard-02.jpg\nhttps://ora-retreats.com/images/moodboard-03.jpg\nhttps://ora-retreats.com/images/moodboard-04.jpg\nhttps://ora-retreats.com/images/moodboard-05.jpg\nhttps://ora-retreats.com/images/moodboard-07.jpg\nhttps://ora-retreats.com/images/moodboard-08.jpg\nhttps://ora-retreats.com/images/moodboard-09.jpg\nhttps://ora-retreats.com/images/moodboard-10.jpg\nhttps://ora-retreats.com/images/moodboard-11.jpg\nhttps://ora-retreats.com/images/moodboard-12.jpg\nhttps://ora-retreats.com/images/moodboard-13.jpg\nhttps://ora-retreats.com/images/moodboard-14.jpg\nhttps://ora-retreats.com/images/moodboard-15.jpg\nhttps://ora-retreats.com/images/moodboard-16.jpg\nhttps://ora-retreats.com/images/moodboard-17.jpg\nhttps://ora-retreats.com/images/moodboard-18.jpg\nhttps://ora-retreats.com/images/moodboard-19.jpg"
-      },
-      {
-        "type": "prices",
-        "visible": true,
-        "title": "practical details",
-        "items": "private double room | €2800\nshared double room | €2200\ntwin shared room | €1900",
-        "button": "",
-        "link": ""
       },
       {
         "type": "lists",
