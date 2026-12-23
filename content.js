@@ -30,7 +30,7 @@ window.CONTENT = {
         "type": "hero",
         "visible": true,
         "video": "video/hero.mp4",
-        "videoMobile": "video/hero-mobile.mp4",
+        "videoMobile": "video/hero-phone.mp4",
         "image": "https://ora-retreats.com/images/hero.jpg",
         "title": "*ora* (noun) —",
         "subtitle": "a sanctuary for the soul, a space where feminine energy flourishes and movement becomes a way to reconnect with yourself.",
@@ -41,7 +41,7 @@ window.CONTENT = {
       {
         "type": "marquee",
         "visible": true,
-        "text": "soulful retreats for women"
+        "text": "yoga · breathwork · nourishing food · deep rest"
       },
       {
         "type": "text",
@@ -117,9 +117,9 @@ window.CONTENT = {
         "type": "text",
         "visible": true,
         "title": "the souls behind *ora*",
-        "subtitle": "meet julie & rilke",
+        "subtitle": "meet Julie & Rilke",
         "eyebrow": "the founders",
-        "body": "*ora* came to life long before there was a name. it grew from years of friendship, long kitchen table conversations, shared travels and a mutual love for a wellbeing in every sense of the word.\n\nwe live in a world that encourages being busy. always connected. always moving. yet so many women are craving the exact opposite: more space, more balance and more moments to simply be.\n\njulie is a yoga teacher, trained in bali with more than 200 hours of practice, and leads part of the practice during the retreats. she is on her own spiritual path, and found her way home to yoga through her personal journey. with *ora*, she hopes to share that same feeling with other women offering a place to discover what yoga can mean beyond the mat.\n\nwith years of experience in event and incentive travel, creating meaningful experiences and making people feel welcome has always been at the heart of what rilke does. she discovered the beauty of yoga and everything it stands for by travelling the world on her own. she got introduced to different cultures, unexpected connections and places that left a lasting impression. along the way, yoga became another reminder that the most meaningful moments are often the simplest ones.\n\ntheir compatibility through their experiences — both professionally and in life, made sense. together they've dreamed of creating something that has meaning. and with that, *ora* was born.\n\nwhether you're joining the retreat to seek connection, or to find stillness within yourself: you have a place at *ora* whatever your purpose or intention may be.",
+        "body": "*ora* came to life long before there was a name. it grew from years of friendship, long kitchen table conversations, shared travels and a mutual love for a wellbeing in every sense of the word.\n\nwe live in a world that encourages being busy. always connected. always moving. yet so many women are craving the exact opposite: more space, more balance and more moments to simply be.\n\nJulie is a yoga teacher, trained in bali with more than 200 hours of practice, and leads part of the practice during the retreats. she is on her own spiritual path, and found her way home to yoga through her personal journey. with *ora*, she hopes to share that same feeling with other women offering a place to discover what yoga can mean beyond the mat.\n\nwith years of experience in event and incentive travel, creating meaningful experiences and making people feel welcome has always been at the heart of what Rilke does. she discovered the beauty of yoga and everything it stands for by travelling the world on her own. she got introduced to different cultures, unexpected connections and places that left a lasting impression. along the way, yoga became another reminder that the most meaningful moments are often the simplest ones.\n\ntheir compatibility through their experiences — both professionally and in life, made sense. together they've dreamed of creating something that has meaning. and with that, *ora* was born.\n\nwhether you're joining the retreat to seek connection, or to find stillness within yourself: you have a place at *ora* whatever your purpose or intention may be.",
         "button": "",
         "link": "",
         "layout": "left",
@@ -332,7 +332,7 @@ window.CONTENT = {
         "type": "lists",
         "visible": true,
         "leftTitle": "included",
-        "left": "x4 nights accommodation at casa maiora\nx3 daily yoga & other movement practices, led by julie and guest teachers\n- morning breathwork, energizing vinyasa, intuitive afternoon practice, and restorative yin or slow flow to end the day\nwater, coffee, tea available all day\nnourishing, light breakfasts to awaken your body gently and fuel your day\nmediterranean-inspired cuisine for lunch and dinner, prepared by a private chef using fresh, seasonal ingredients\naccess to the pool, private gardens and outdoor showers\nmoments of connection and quiet reflection, woven throughout the days\nsupport with travel planning, including transfer coordination from brindisi airport",
+        "left": "x4 nights accommodation at casa maiora\nx3 daily yoga & other movement practices, led by Julie and guest teachers\n- morning breathwork, energizing vinyasa, intuitive afternoon practice, and restorative yin or slow flow to end the day\nwater, coffee, tea available all day\nnourishing, light breakfasts to awaken your body gently and fuel your day\nmediterranean-inspired cuisine for lunch and dinner, prepared by a private chef using fresh, seasonal ingredients\naccess to the pool, private gardens and outdoor showers\nmoments of connection and quiet reflection, woven throughout the days\nsupport with travel planning, including transfer coordination from brindisi airport",
         "rightTitle": "not included",
         "right": "flights and transport to the retreat location (we'll help coordinate transfers from brindisi airport to make your arrival smooth and easy)\ntravel insurance and/or trip cancellation insurance\nmassages or any other activities outside the organised program",
         "image": "https://ora-retreats.com/images/sample_itinerary.jpeg"

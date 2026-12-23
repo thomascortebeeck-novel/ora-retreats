@@ -197,3 +197,23 @@ header .logo img{margin-top:8px}
 /* footer: links under each other */
 footer{padding:48px 20px}footer a{display:block;margin:0 auto;padding:7px 0;width:max-content}footer p+p{margin-top:16px;font-size:.85em;opacity:.8}
 }
+/* v12: hero video without play button, tighter phone spacing */
+.hero video.bg{opacity:0;transition:opacity 1.2s}.hero video.bg.plays{opacity:1}
+.hero video.bg::-webkit-media-controls,.hero video.bg::-webkit-media-controls-start-playback-button{display:none!important;-webkit-appearance:none}
+.still{overflow:hidden}.still i{position:absolute;inset:0;background:center/cover;animation:drift 24s ease-in-out infinite alternate}
+@keyframes drift{from{transform:scale(1)}to{transform:scale(1.14) translate(-2%,-2%)}}
+@media(prefers-reduced-motion:reduce){.still i{animation:none}}
+@media(max-width:760px){
+.ed section:not(.hero){padding-top:36px;padding-bottom:36px}
+.ed main>section:first-child:not(.hero){padding-top:92px}
+/* same background as the section above: one gap instead of two */
+.ed main>section:not([class])+section:not([class]),.ed main>.tone-sand+.tone-sand,.ed main>.tone-dark+.tone-dark{padding-top:0}
+.trio div{padding:14px 20px}.ed section:has(>.trio){padding-top:22px;padding-bottom:22px}
+.eb{margin-bottom:14px!important}.stm .note{margin-top:16px}.narrow p{margin-bottom:16px}
+.wide>.sub{margin-bottom:24px}.blk{margin-bottom:28px}
+}
+/* phone: slightly darker video so the white text stays readable */
+@media(max-width:760px){.ed .hero:not(.chero):not(.med):after{background:linear-gradient(180deg,#0005 0%,#0004 35%,#0007 100%)}}
+/* v13: quieter moving text bar */
+.marq{padding:10px 0;border-color:#0001}.marq .track{animation-duration:220s}.marq span{font-size:.92rem;letter-spacing:.14em;opacity:.75}
+@media(max-width:760px){.marq{padding:8px 0}.marq span{font-size:.85rem}}
